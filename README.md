@@ -46,5 +46,5 @@ flutter build web --release --base-href "/YOUR_REPO_NAME/" --dart-define=SUPABAS
 ```
 
 ### 4. Web-версия
-- Ссылка на опубликованную Web-версию: `<добавьте ссылку после публикации на GitHub Pages или Vercel>`
+- Ссылка на опубликованную Web-версию: `<https://a1men4ik.github.io/stock_control/>`
 - Скриншоты: `<добавьте скриншоты в папку docs/screenshots/ перед защитой>`
